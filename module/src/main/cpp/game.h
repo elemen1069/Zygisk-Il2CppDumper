@@ -5,6 +5,6 @@
 #ifndef ZYGISK_IL2CPPDUMPER_GAME_H
 #define ZYGISK_IL2CPPDUMPER_GAME_H
 
-#define GamePackageName "net.kernys.aooni"
+#define GamePackageName "com.weyghs.zueewujgfd"
 
 #endif //ZYGISK_IL2CPPDUMPER_GAME_H
